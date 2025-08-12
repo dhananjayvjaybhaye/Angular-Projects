@@ -1,0 +1,50 @@
+div#Heading{
+    text-align: center;
+    letter-spacing: 5px;
+    font-size: 40px;
+    color:aliceblue;
+    margin-bottom: 30px;
+    padding: 10px;
+}
+
+div#Heading:hover{
+    border: 2px solid aliceblue;
+    letter-spacing: 10px;
+}
+
+.btn{
+    width: 100px;
+    height: 100px;
+    border : 3px solid black;
+    border-radius: 50%;
+    margin: 10px;
+    cursor: pointer;
+    color: azure;
+}
+
+.bg-red{
+    background-color: rgba(255, 0, 0, 0.669);
+}
+
+.bg-black{
+    background-color: rgb(83, 82, 82);
+}
+
+.bg-green{
+    background-color: rgba(0, 128, 0, 0.655);
+}
+
+.btn:hover
+{
+    border: 3px solid whitesmoke;
+}
+
+.count{
+    width: 300px;
+    background: rgb(233, 225, 225);
+    padding:20px;
+    font-size: 45px;
+    border-radius:20px;
+    margin:auto;
+    margin-bottom: 50px;
+}
